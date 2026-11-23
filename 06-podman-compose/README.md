@@ -1,5 +1,7 @@
 # Run Docker Compose on Podman
 
+[Watch the tutorial](https://youtu.be/9_z4y8O7lg4).
+
 Run the same notes app with Docker and rootless Podman on Linux. Check which Compose provider Podman uses, then confirm a note survives replacing the Podman containers.
 
 ## Check the tools
