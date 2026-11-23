@@ -9,6 +9,7 @@ Practical Docker tutorials, from first container to a working local development 
 | 03 — Smaller images and build caching | Video in production | [Walkthrough and files](03-smaller-faster-builds/) |
 | 04 — Container state, ports, mounts and settings | Video in production | [Walkthrough and files](04-debug-containers/) |
 | 05 — Build and check an image in GitHub Actions | Video in production | [Walkthrough and files](05-ci-image-build/) |
+| 06 — Run Docker Compose on Podman | Video in production | [Walkthrough and files](06-podman-compose/) |
 
 ## Follow along
 
