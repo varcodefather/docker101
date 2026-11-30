@@ -1,0 +1,29 @@
+Original GitHub Actions job log excerpt
+Repository: varcodefather/docker101
+Run: https://github.com/varcodefather/docker101/actions/runs/43947350602
+Job: 133580422098
+Formatting: timestamps and ANSI controls removed; output unchanged.
+
+#14 19.16 --- FAIL: TestPageAndHealth (0.00s)
+#14 19.16     main_test.go:19: /: status=200 body="<!doctype html>\n<meta charset=\"utf-8\"><title>Docker builds 101</title>\n<style>body{background:#101923;color:#edf4f8;font:28px system-ui;max-width:1000px;margin:70px auto}h1{color:#31ceb2}code{font-size:22px}</style>\n<h1>Hello from CI</h1><p>Same app. Different Docker build.</p>\n<p>Request ID: <code>799fc3fa-851c-4381-b9fb-3676328314f5</code></p>"
+#14 19.16 FAIL
+#14 19.16 FAIL	example.com/builds101	0.003s
+#14 19.16 FAIL
+#14 ERROR: process "/bin/sh -c go test ./... && CGO_ENABLED=0 go build -o /server ." did not complete successfully: exit code: 1
+------
+ > [build 6/6] RUN --mount=type=cache,target=/go/pkg/mod --mount=type=cache,target=/root/.cache/go-build     go test ./... && CGO_ENABLED=0 go build -o /server .:
+19.16 --- FAIL: TestPageAndHealth (0.00s)
+19.16     main_test.go:19: /: status=200 body="<!doctype html>\n<meta charset=\"utf-8\"><title>Docker builds 101</title>\n<style>body{background:#101923;color:#edf4f8;font:28px system-ui;max-width:1000px;margin:70px auto}h1{color:#31ceb2}code{font-size:22px}</style>\n<h1>Hello from CI</h1><p>Same app. Different Docker build.</p>\n<p>Request ID: <code>799fc3fa-851c-4381-b9fb-3676328314f5</code></p>"
+19.16 FAIL
+19.16 FAIL	example.com/builds101	0.003s
+19.16 FAIL
+------
+Dockerfile:8
+--------------------
+   7 |     COPY . .
+   8 | >>> RUN --mount=type=cache,target=/go/pkg/mod --mount=type=cache,target=/root/.cache/go-build \
+   9 | >>>     go test ./... && CGO_ENABLED=0 go build -o /server .
+  10 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c go test ./... && CGO_ENABLED=0 go build -o /server ." did not complete successfully: exit code: 1
+##[error]Process completed with exit code 1.

@@ -1,0 +1,13 @@
+Original GitHub Actions job log excerpt
+Repository: varcodefather/docker101
+Run: https://github.com/varcodefather/docker101/actions/runs/43946807013
+Job: 133578538201
+Formatting: timestamps and ANSI controls removed; output unchanged.
+
+##[group]Run docker run -d --name ci-demo --memory 128m --cpus 0.5 -p 127.0.0.1:18080:8080 ci-demo:check
+docker run -d --name ci-demo --memory 128m --cpus 0.5 -p 127.0.0.1:18080:8080 ci-demo:check
+python3 smoke_test.py http://127.0.0.1:18080
+shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+##[endgroup]
+8178142ecd93437b5bf4ef485e3a1e02960cb3352611b2eb6ea767851ffccad6
+Smoke check passed: expected greeting and request identity

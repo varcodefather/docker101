@@ -37,6 +37,21 @@ Open <http://127.0.0.1:18080>. Expect **Hello from CI** and a request ID.
 The smoke script waits briefly for startup, then checks the response content.
 It exits unsuccessfully if the app never returns the expected page.
 
+Open <http://127.0.0.1:18080/healthz> to see its separate `ok` response. A
+successful HTTP status alone does not identify the expected home page. Test
+that the smoke script rejects this healthy but different content:
+
+```sh
+python3 smoke_test.py http://127.0.0.1:18080/healthz
+```
+
+This deliberately fails after its short retry interval with unexpected-content
+output. Restore the intended target and expect success:
+
+```sh
+python3 smoke_test.py http://127.0.0.1:18080
+```
+
 ```sh
 docker logs ci-demo
 docker rm -f ci-demo
@@ -75,6 +90,13 @@ and inspect the new run for that repaired commit.
 A successful build here does not publish an image or deploy anything. The image
 exists only on that temporary runner. This workflow uploads no image archive,
 Actions cache or build artifact, and requests no package-write permission.
+
+## Recorded job logs
+
+[Successful smoke check](run-logs/success.log) and [failed build](run-logs/failure.log)
+contain original output from the linked GitHub Actions jobs. The recording uses
+these excerpts for readable log review. Only timestamps and ANSI formatting were
+removed. Each excerpt identifies its source run and job.
 
 ## References
 
