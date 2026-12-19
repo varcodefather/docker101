@@ -1,0 +1,12 @@
+[Unit]
+Description=Rootless nginx demo
+
+[Container]
+Image=docker.io/library/nginx:alpine
+PublishPort=127.0.0.1:8080:80
+
+[Service]
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
