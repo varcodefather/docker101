@@ -29,3 +29,5 @@ Each tutorial gets its own numbered folder. New folders appear after their demos
 [YouTube — @varCodeFather](https://www.youtube.com/@varCodeFather)
 
 - [Podman Quadlet](07-podman-quadlet/) — run rootless nginx with systemd and test automatic recovery.
+
+- [Docker contexts](08-docker-contexts/) — find a missing web server and diagnose a broken Docker connection.
