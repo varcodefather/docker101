@@ -33,3 +33,5 @@ Each tutorial gets its own numbered folder. New folders appear after their demos
 - [Docker contexts](08-docker-contexts/) — find a missing web server and diagnose a broken Docker connection.
 
 - [Podman bind mounts](09-podman-permissions/) — fix rootless permissions and test read-only mounts.
+
+- [Podman pods and localhost](10-podman-pods/) — reproduce a port collision and run two NGINX servers in one pod.
