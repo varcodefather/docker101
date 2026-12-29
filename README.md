@@ -35,3 +35,5 @@ Each tutorial gets its own numbered folder. New folders appear after their demos
 - [Podman bind mounts](09-podman-permissions/) — fix rootless permissions and test read-only mounts.
 
 - [Podman pods and localhost](10-podman-pods/) — reproduce a port collision and run two NGINX servers in one pod.
+
+- [Podman volume backup and restore](11-podman-backup/) — restore a bakery site and verify its contents.
