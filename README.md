@@ -37,3 +37,5 @@ Each tutorial gets its own numbered folder. New folders appear after their demos
 - [Podman pods and localhost](10-podman-pods/) — reproduce a port collision and run two NGINX servers in one pod.
 
 - [Podman volume backup and restore](11-podman-backup/) — restore a bakery site and verify its contents.
+
+- [Run Kubernetes YAML locally with Podman](12-podman-play/) — change a local Pod and troubleshoot an occupied host port.
